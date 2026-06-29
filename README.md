@@ -417,11 +417,4 @@ This project is released under the MIT License.
 # Author
 
 **Arif Efendi**
-
 Software Engineer | Backend Developer | Laravel Developer
-
-GitHub
-
-```
-https://github.com/yourusername
-```
